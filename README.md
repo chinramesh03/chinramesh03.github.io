@@ -20,9 +20,4 @@ Repository name:
 
 Push the files to the `main` branch and enable **Settings → Pages → Deploy from a branch → main → / (root)**.
 
-## Before publishing
 
-1. Replace `your-email@example.com` with your real email.
-2. Replace the LinkedIn placeholder with your LinkedIn profile.
-3. Put your actual resume in the root as `resume.pdf`.
-4. Add a profile image under `assets/` if desired.
