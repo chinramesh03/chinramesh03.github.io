@@ -1,218 +1,129 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ramesh — Team Lead, .NET, Azure, AI & Agentic AI Engineer.">
-  <meta name="author" content="Ramesh">
-  <meta property="og:title" content="Ramesh | .NET • Azure • AI">
-  <meta property="og:description" content="Modern portfolio of Ramesh, Team Lead specializing in .NET, Azure, cloud modernization and Agentic AI.">
-  <meta property="og:type" content="website">
-  <title>Ramesh | .NET • Azure • AI</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chinthakindi Ramesh — Team Lead, Senior .NET Full Stack Engineer, Azure, Microservices, Gen AI and Agentic AI.">
+  <title>Chinthakindi Ramesh | .NET • Azure • Gen AI • Agentic AI</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="progress" id="progress"></div>
-
-  <header class="nav-wrap">
-    <nav class="nav container">
-      <a class="brand" href="#home"><span>&lt;</span>Ramesh<span>/&gt;</span></a>
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#ai">AI Focus</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#home">CR<span>.</span></a>
+    <nav>
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#contact">Contact</a>
     </nav>
-  </header>
+    <a class="nav-cta" href="mailto:rameshch.developer@gmail.com">Let's Connect</a>
+  </div>
+</header>
 
-  <main>
-    <section id="home" class="hero container">
-      <div class="hero-copy reveal">
-        <p class="eyebrow">TEAM LEAD • .NET • AZURE • AI</p>
-        <h1>Building modern software with <span>cloud, code & AI.</span></h1>
-        <p class="hero-text">
-          I’m Ramesh, a Team Lead focused on .NET modernization, Azure cloud engineering
-          and practical Agentic AI solutions. I enjoy turning legacy systems and complex
-          requirements into reliable, scalable products.
-        </p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#projects">View Projects <span>↗</span></a>
-          <a class="btn secondary" href="resume.pdf" download>Download Resume</a>
-        </div>
-        <div class="quick-links">
-          <a href="https://github.com/chinramesh03" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="mailto:your-email@example.com">Email ↗</a>
-        </div>
+<main>
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">TEAM LEAD * LEAD AI ENGINEER • SENIOR SOFTWARE ENGINEER</div>
+      <h1>Building modern <span>.NET & AI</span> solutions for enterprise systems.</h1>
+      <p class="lead">9+ years across enterprise software engineering, cloud modernization and production delivery — with strong hands-on experience in .NET, Azure, Microservices, Gen AI and Agentic AI.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore My Work</a>
+        <a class="btn secondary" href="mailto:rameshch.developer@gmail.com?subject=Portfolio%20Opportunity">Contact Me</a>
       </div>
+      <div class="chips"><span>.NET 8</span><span>Azure</span><span>Microservices</span><span>Gen AI</span><span>Agentic AI</span></div>
+    </div>
+    <aside class="hero-card">
+      <div class="avatar">CR</div>
+      <h2>Chinthakindi Ramesh</h2>
+      <p>Team Lead · Senior .NET / Full Stack Engineer</p>
+      <div class="stats">
+        <div><strong>9+</strong><small>Years Experience</small></div>
+        <div><strong>4+</strong><small>Years Gen AI</small></div>
+        <div><strong>90%+</strong><small>Recent Test Coverage</small></div>
+      </div>
+      <div class="location">📍 Hyderabad / Remote</div>
+    </aside>
+  </div>
+</section>
 
-      <div class="hero-visual reveal">
-        <div class="orb"></div>
-        <div class="code-card">
-          <div class="window-bar"><i></i><i></i><i></i><span>Ramesh.cs</span></div>
-          <pre><code><b>public class</b> Ramesh
-{
-  <b>public string</b> Role
-    => <em>"Team Lead"</em>;
+<section id="about" class="section">
+  <div class="container two-col">
+    <div>
+      <div class="section-kicker">ABOUT ME</div>
+      <h2>Engineering leadership with a modernization mindset.</h2>
+    </div>
+    <div class="copy">
+      <p>I am a Team Lead and Senior .NET Full Stack Engineer focused on designing, modernizing and supporting enterprise applications across Banking, Financial Services, Healthcare, Education and Retail.</p>
+      <p>My recent work combines .NET 8 modernization with Agentic AI and human review for backend refactoring, optimization and validation. I enjoy turning legacy platforms into maintainable, observable and cloud-ready systems.</p>
+    </div>
+  </div>
+</section>
 
-  <b>public string[]</b> Focus
-    => [
-      <em>".NET 8"</em>,
-      <em>"Azure"</em>,
-      <em>"Agentic AI"</em>,
-      <em>"RAG"</em>
-    ];
-}</code></pre>
-        </div>
-      </div>
-    </section>
+<section id="skills" class="section dark">
+  <div class="container">
+    <div class="section-kicker">TECHNICAL TOOLKIT</div>
+    <h2>From APIs to AI/ML: Building Intelligent, Cloud-Native Systems.</h2>
+    <div class="skill-grid">
+      <article><h3>Backend</h3><p>C# · .NET · .NET 8 · ASP.NET Core · Web API · MVC · EF Core · LINQ · ADO.NET</p></article>
+      <article><h3>Architecture</h3><p>Microservices · Clean Architecture · CQRS · Multi-tenancy · Idempotency · Concurrency · REST</p></article>
+      <article><h3>Azure & Cloud</h3><p>Azure Functions · APIM · Azure SQL · Data Factory · Key Vault · App Service · AWS</p></article>
+      <article><h3>Frontend</h3><p>ReactJS · Angular · VueJS · JavaScript · TypeScript · NodeJS</p></article>
+      <article><h3>AI Engineering</h3><p>Gen AI · Agentic AI · AAVA · AI Agents · Multi Agents · Workflows · MCP · LLM Council · Gitnexus · BMAD</p></article>
+      <article><h3>Quality & DevOps</h3><p>xUnit · NUnit · Moq · Integration Testing · Azure DevOps · GitHub · Sonar Cloud · Checkmarx · JIRA</p></article>
+    </div>
+  </div>
+</section>
 
-    <section id="about" class="section container">
-      <div class="section-head reveal">
-        <p class="eyebrow">01 — ABOUT</p>
-        <h2>Engineering experience with a modern AI mindset.</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-card reveal">
-          <p>
-            I’m a software engineering professional and Team Lead working across backend
-            development, application modernization, cloud technologies and AI-assisted
-            engineering. My current work includes migrating legacy Web Forms and ASP.NET
-            applications to .NET 8 for an education platform.
-          </p>
-          <p>
-            Alongside conventional engineering practices, I explore Agentic AI, RAG,
-            Azure OpenAI, AI agents, workflows and multi-agent patterns to improve
-            development productivity, code quality and delivery.
-          </p>
-        </div>
-        <div class="stats reveal">
-          <div><strong>.NET 8</strong><span>Modern backend</span></div>
-          <div><strong>Azure</strong><span>Cloud engineering</span></div>
-          <div><strong>AI</strong><span>Agents & RAG</span></div>
-          <div><strong>Lead</strong><span>Delivery & mentoring</span></div>
-        </div>
-      </div>
-    </section>
+<section id="experience" class="section">
+  <div class="container">
+    <div class="section-kicker">EXPERIENCE</div>
+    <h2>Selected professional journey.</h2>
+    <div class="timeline">
+      <article><div class="year">2024 — 2026</div><div><h3>Team Lead · Ascendion</h3><p class="muted">Pearson — Telerik to .NET Migration</p><p>Led modernization of legacy Web Forms / ASP.NET applications to .NET 8. Designed services, implemented business logic, created tests, reviewed code and supported security analysis, QA/SIT and production deployments.</p></div></article>
+      <article><div class="year">2024 — 2026</div><div><h3>Senior Software Engineer · Healthcare</h3><p class="muted">Columbia Asia — MCare21</p><p>Built cloud healthcare APIs and microservices using Clean Architecture and CQRS, with multi-tenant routing, optimistic concurrency, idempotent APIs, centralized exception handling and Azure telemetry.</p></div></article>
+      <article><div class="year">2023 — 2024</div><div><h3>Senior Software Engineer</h3><p class="muted">EPAM</p></div></article>
+      <article><div class="year"></div><div><h3>Senior Software Engineer · Financial Services</h3><p class="muted">Broadridge</p><p>Developed Web APIs, business logic and microservices for fund communications, deal management and securitization platforms with Azure, SQL Server, Cosmos DB and React/Vue.</p></div></article>
+      <article><div class="year">2022 — 2023</div><div><h3>Software Engineer · Infosys</h3><p class="muted">UBS — Asset Management Investment Risk</p><p>Delivered task processing, notification and backtesting workflows using .NET, Azure Functions, Azure SQL, Data Factory, React and Microservices.</p></div></article>
+      <article><div class="year">2016 — 2022</div><div><h3>Software Developer · Vengai Software Solutions</h3><p class="muted">LSAC · AHA</p><p>Developed Azure APIs and cloud capabilities for education/admissions and healthcare billing platforms, including Azure SQL, Service Fabric, APIM, Key Vault, Data Factory and App Service.</p></div></article>
+    </div>
+  </div>
+</section>
 
-    <section id="experience" class="section alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">02 — EXPERIENCE</p>
-          <h2>Recent professional journey.</h2>
-        </div>
-        <article class="timeline-card reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-meta">
-            <span>Dec 2024 — Present</span>
-            <span>Team Lead</span>
-          </div>
-          <h3>Ascendion Engineering Private Limited</h3>
-          <p class="role">Telerik to .NET Migration · Client: Pearson · Feb 2026 — Present</p>
-          <ul>
-            <li>Lead backend modernization from legacy Web Forms and ASP.NET applications to .NET 8.</li>
-            <li>Design services, implement business logic, write unit tests and perform code reviews.</li>
-            <li>Use AI-assisted and Agentic AI workflows with human review for refactoring, optimization and validation.</li>
-            <li>Coordinate QA/SIT defect resolution and production deployments across multiple environments.</li>
-            <li>Contribute to requirements, refinement, sprint planning, reviews, retrospectives and release planning.</li>
-          </ul>
-          <div class="tags">
-            <span>.NET 8</span><span>C#</span><span>ASP.NET</span><span>Web API</span><span>SQL Server</span><span>Azure</span><span>AI</span>
-          </div>
-        </article>
-      </div>
-    </section>
+<section id="projects" class="section alt">
+  <div class="container">
+    <div class="section-kicker">FEATURED WORK</div>
+    <h2>What I build.</h2>
+    <div class="project-grid">
+      <article class="project"><div class="tag">MODERNIZATION</div><h3>Legacy → .NET 8</h3><p>Enterprise modernization approach for Web Forms / ASP.NET workloads with service decomposition, testing, code review and controlled production rollout.</p><span>.NET 8 · C# · Web API · SQL Server</span></article>
+      <article class="project"><div class="tag">HEALTHCARE</div><h3>Cloud Healthcare Microservices</h3><p>Multi-tenant backend architecture supporting patient lifecycle, EHR, appointments, tasks, RBAC and related healthcare capabilities.</p><span>EF Core · CQRS · Azure · Microservices</span></article>
+      <article class="project"><div class="tag">AGENTIC AI</div><h3>AI-Assisted Engineering</h3><p>Agentic workflows with human review for refactoring, optimization, validation and engineering productivity.</p><span>AAVA · Agents · MCP · LLMs · Claude</span></article>
+      <article class="project"><div class="tag">CLOUD</div><h3>Azure Application Platform</h3><p>API and application delivery using Functions, APIM, SQL, Data Factory, Key Vault, App Service and DevOps practices.</p><span>Azure · DevOps · Security · Observability</span></article>
+    </div>
+  </div>
+</section>
 
-    <section id="skills" class="section container">
-      <div class="section-head reveal">
-        <p class="eyebrow">03 — SKILLS</p>
-        <h2>Tools I use to build and modernize.</h2>
-      </div>
-      <div class="skill-grid">
-        <div class="skill-card reveal"><span class="skill-icon">C#</span><h3>Backend</h3><p>.NET 8 · C# · ASP.NET · MVC · Web API · ADO.NET</p></div>
-        <div class="skill-card reveal"><span class="skill-icon">☁</span><h3>Cloud</h3><p>Microsoft Azure · AWS · Cloud migration · Azure DevOps</p></div>
-        <div class="skill-card reveal"><span class="skill-icon">DB</span><h3>Data</h3><p>SQL Server · Relational design · Queries · Data access</p></div>
-        <div class="skill-card reveal"><span class="skill-icon">AI</span><h3>AI Engineering</h3><p>Agentic AI · RAG · Azure OpenAI · AI agents · Workflows · LLM patterns</p></div>
-        <div class="skill-card reveal"><span class="skill-icon">UI</span><h3>Frontend</h3><p>React · HTML · CSS · JavaScript · Responsive web applications</p></div>
-        <div class="skill-card reveal"><span class="skill-icon">⚙</span><h3>Delivery</h3><p>GitHub · Azure DevOps · JIRA · Agile · Code review · Testing</p></div>
-      </div>
-    </section>
+<section class="section quote">
+  <div class="container">
+    <p>“Modernize boldly. Automate intelligently. Keep humans in the loop where engineering judgment matters.”</p>
+  </div>
+</section>
 
-    <section id="projects" class="section alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">04 — PROJECTS</p>
-          <h2>Selected engineering & AI work.</h2>
-        </div>
-        <div class="project-grid">
-          <article class="project-card featured reveal">
-            <div class="project-top"><span class="project-number">01</span><span>MODERNIZATION</span></div>
-            <h3>Telerik → .NET 8 Modernization</h3>
-            <p>Modernizing legacy education applications into maintainable .NET 8 backend services, with testing, code review and deployment support.</p>
-            <div class="tags"><span>.NET 8</span><span>C#</span><span>ASP.NET</span><span>SQL</span></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-top"><span class="project-number">02</span><span>AI</span></div>
-            <h3>AI Agents</h3>
-            <p>Exploration of autonomous and tool-enabled agents, workflows, multi-agent patterns and human-in-the-loop engineering.</p>
-            <div class="tags"><span>Python</span><span>Agents</span><span>LLM</span><span>Workflows</span></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-top"><span class="project-number">03</span><span>GENAI</span></div>
-            <h3>RAG Application</h3>
-            <p>Retrieval-Augmented Generation concepts for grounding LLM responses with enterprise documents and relevant context.</p>
-            <div class="tags"><span>RAG</span><span>Azure OpenAI</span><span>Embeddings</span></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-top"><span class="project-number">04</span><span>AI PLATFORM</span></div>
-            <h3>AAVA Exploration</h3>
-            <p>Hands-on exploration of Agentic AI accelerators, AI workflows, MCP, multi-agent concepts and developer productivity patterns.</p>
-            <div class="tags"><span>Agentic AI</span><span>MCP</span><span>AI Workflows</span></div>
-          </article>
-        </div>
+<section id="contact" class="section">
+  <div class="container contact">
+    <div><div class="section-kicker">LET'S CONNECT</div><h2>Have a .NET, Azure or AI engineering challenge?</h2><p>I'm open to senior engineering, architecture, AI engineering and remote/hybrid opportunities.</p></div>
+    <div class="contact-card">
+      <a href="mailto:rameshch.developer@gmail.com">rameshch.developer@gmail.com</a>
+      <a href="tel:+918341203784">+91 83412 03784</a>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/ramesh-ch-873873268/" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/chinramesh03" aria-label="GitHub">GitHub</a>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
+</main>
 
-    <section id="ai" class="section container">
-      <div class="section-head reveal">
-        <p class="eyebrow">05 — AI FOCUS</p>
-        <h2>From asking AI to building AI-driven workflows.</h2>
-      </div>
-      <div class="ai-roadmap reveal">
-        <div class="road"><span>01</span><div><h3>Research</h3><p>Use AI to research, reason and accelerate learning.</p></div></div>
-        <div class="road"><span>02</span><div><h3>Tools</h3><p>Connect models with applications, data and enterprise tools.</p></div></div>
-        <div class="road"><span>03</span><div><h3>Workflows</h3><p>Design input → process → output loops with validation and repeatability.</p></div></div>
-        <div class="road"><span>04</span><div><h3>Agents</h3><p>Build applications that plan, call tools, reason and execute tasks.</p></div></div>
-        <div class="road"><span>05</span><div><h3>AI Employee</h3><p>Move toward outcome-oriented, monitored autonomous workflows.</p></div></div>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-      <div class="container contact-card reveal">
-        <p class="eyebrow">06 — CONTACT</p>
-        <h2>Let’s build something useful.</h2>
-        <p>Open to conversations around .NET modernization, Azure, AI engineering and Agentic AI.</p>
-        <div class="hero-actions">
-          <a class="btn primary" href="mailto:your-email@example.com">Get in touch ↗</a>
-          <a class="btn secondary" href="https://github.com/chinramesh03" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer container">
-    <span>© <span id="year"></span> Ramesh</span>
-    <span>Built for GitHub Pages · .NET · Azure · AI</span>
-  </footer>
-
-  <script src="script.js"></script>
+<footer><div class="container footer-inner"><span>© 2026 Chinthakindi Ramesh</span><span>.NET · Azure · Gen AI · Agentic AI</span></div></footer>
+<script src="script.js"></script>
 </body>
 </html>

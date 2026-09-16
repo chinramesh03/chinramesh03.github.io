@@ -1,23 +1,28 @@
-# Ramesh — GitHub Pages Portfolio
+# Chinthakindi Ramesh Portfolio
 
-Personal portfolio website for **Ramesh**, Team Lead focused on .NET, Azure, cloud modernization and Agentic AI.
+A standalone responsive portfolio inspired by the supplied reference website and rebuilt with profile content from the provided resume.
 
 ## Run locally
+No Node.js is required.
 
-Open `index.html` in a browser, or run a local server:
+Option 1: double-click `index.html`.
 
-```bash
-python -m http.server 8000
+Option 2:
+```powershell
+cd ramesh-portfolio
+python -m http.server 5500
 ```
+Open http://localhost:5500
 
-Then visit `http://localhost:8000`.
+## Deploy to Vercel
+1. Create a GitHub repository.
+2. Push these files.
+3. Import the repository into Vercel.
+4. Framework preset: Other.
+5. Build command: leave empty.
+6. Output directory: `.`
 
-## Publish on GitHub Pages
-
-Repository name:
-
-`chinramesh03.github.io`
-
-Push the files to the `main` branch and enable **Settings → Pages → Deploy from a branch → main → / (root)**.
-
-
+## Personalize
+- Replace the `#` LinkedIn/GitHub links in `index.html`.
+- Add a professional headshot if desired.
+- Add project repository/demo URLs to the Featured Work cards.
